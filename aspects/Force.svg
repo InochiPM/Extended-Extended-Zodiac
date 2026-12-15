@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="b" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" width="118.115" height="118.115" viewBox="0 0 118.115 118.115">
+  <g id="c" data-name="Aspects">
+    <g id="d" data-name="Force">
+      <g id="e" data-name="Force">
+        <polygon points="67.203 118 59.058 59.058 50.587 118.115 67.203 118" fill="#002d2a"/>
+        <polygon points="50.912 .116 59.058 59.058 67.529 0 50.912 .116" fill="#002d2a"/>
+        <polygon points=".116 67.203 59.058 59.058 0 50.587 .116 67.203" fill="#002d2a"/>
+        <polygon points="118 50.912 59.058 59.058 118.115 67.529 118 50.912" fill="#002d2a"/>
+        <polygon points="94.977 11.62 59.058 59.058 106.808 23.287 94.977 11.62" fill="#002d2a"/>
+        <polygon points="23.139 106.496 59.058 59.058 11.308 94.828 23.139 106.496" fill="#002d2a"/>
+        <polygon points="11.62 23.139 59.058 59.058 23.287 11.308 11.62 23.139" fill="#002d2a"/>
+        <polygon points="94.828 106.808 106.496 94.977 59.058 59.058 94.828 106.808" fill="#002d2a"/>
+      </g>
+    </g>
+  </g>
+</svg>
