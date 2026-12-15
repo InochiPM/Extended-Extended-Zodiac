@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>The Extended Extended Zodiac</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap" rel="stylesheet">
+        <link rel="icon" type="image/png" href="assets/favicon/favicon.png" id="favicon">
+        <link rel="apple-touch-icon" href="assets/favicon/favicon.png">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div id="bg" aria-hidden="true"></div>
+        <div class="page">
+            <header class="top col">
+                <div class="titlebar">
+                    <div class="banner" id="banner" hidden></div>
+                    <h1><a id="logo" href="#">The Extended Extended Zodiac</a></h1>
+                    <h2 class="by" id="byline"></h2>
+                </div>
+                <nav aria-label="Main">
+                    <a href="#" data-n="">Home</a>
+                    <a href="#test" data-n="test">Take the test</a>
+                    <a href="#allsigns" data-n="allsigns">All signs</a>
+                    <a href="#about-classes" data-n="about">About</a>
+                    <a href="#credits" data-n="credits">Credits</a>
+                </nav>
+            </header>
+            <main id="app" class="col" aria-live="polite"></main>
+            <footer class="col" id="foot"></footer>
+        </div>
+        <!-- sign pop-up -->
+        <div id="sm" class="modal" hidden>
+            <div class="smbox" id="smbox" role="dialog" aria-modal="true" aria-label="Sign details">
+                <div class="smbar">
+                    <button data-nav="-1" aria-label="Previous sign">‹</button>
+                    <button data-nav="1" aria-label="Next sign">›</button>
+                    <button id="smx" aria-label="Close">×</button>
+                </div>
+                <div id="smc"></div>
+            </div>
+        </div>
+        <!-- shown when the browser blocks copying -->
+        <div id="out" role="dialog" aria-modal="true" aria-label="Copy text">
+            <div class="box">
+                <p><b>Your browser blocked the copy.</b> Select all of this and copy it yourself.</p>
+                <textarea id="outt" readonly></textarea>
+                <p class="row" style="justify-content:flex-end"><button class="btn sm" id="outx">Close</button></p>
+            </div>
+        </div>
+        <script src="data/zodiac-data.js"></script>
+        <script src="js/zodiac-core.js"></script>
+        <script src="js/app.js"></script>
+    </body>
+</html>
